@@ -465,8 +465,9 @@
                 videos: [
                     "https://www.youtube.com/embed/2YWagaSmCgw",
                     "https://youtube.com/embed/Xs2x3QC9PIE",
-                    "https://youtube.com/embed/9_nBgyPeRTU"   
-                        ],
+                    "https://youtube.com/embed/9_nBgyPeRTU"  
+                    "https://youtube.com/embed/A51f8CBQXjw"
+                      ],
                 images: [
                     
                 ],
@@ -591,7 +592,26 @@
                        Productor y editor | Serie de videos dirigidos para docentes de la Universidad Iberoamericana
                     </h3>
                 ` : ''}
-                
+
+                 <!-- REPRODUCTOR DE VIDEO administrar almacenamiento-->
+                ${data.videos?.[3] ? `
+                    <div class="mb-8">
+                        <div class="aspect-video rounded-2xl overflow-hidden border border-brand-border bg-black">
+                                ${data.videos.map(video => `
+                                <iframe
+                                    src="${data.videos[2]}"
+                                    class="w-full h-full"
+                                    title="Video de producción audiovisual"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    allowfullscreen>
+                                </iframe>
+                            `).join('')}
+                        </div>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg mb-4">
+                       Varias funciones y editor | Cortometraje Administrar Almacenamiento
+                    </h3>
+                ` : ''}
 
                 <!-- Galería de imágenes / Slider simulado -->
                 <div class="grid grid-cols-1 gap-4 mb-8">
