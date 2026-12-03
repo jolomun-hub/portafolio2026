@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTAFOLIO 2026 | Diseño Digital</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0a0f1d',
+                            card: '#111827',
+                            border: '#1f2937',
+                            emerald: '#10b981',
+                            cyan: '#06b6d4',
+                            accent: '#3b82f6'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Modern Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0f1d;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1f2937;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #10b981;
+        }
+        /* Custom Glowing & Gradient Effects */
+        .glow-effect {
+            box-shadow: 0 0 35px -5px rgba(16, 185, 129, 0.15);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #10b981 0%, #06b6d4 50%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-grid-pattern {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-slate-200 font-sans selection:bg-brand-emerald selection:text-black antialiased overflow-x-hidden">
+
+    <!-- Navegación Fija Bar -->
+    <nav class="fixed top-0 left-0 w-full z-40 bg-brand-dark/80 backdrop-blur-md border-b border-brand-border/60 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#hero" class="font-display font-black text-xl tracking-wider text-white flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-brand-emerald animate-pulse"></span>
+                PORTAFOLIO<span class="text-brand-cyan">2026</span>
+            </a>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-400">
+                <a href="#hero" class="hover:text-brand-emerald transition-colors">Inicio</a>
+                <a href="#about" class="hover:text-brand-emerald transition-colors">Quien soy</a>
+                <a href="#projects" class="hover:text-brand-emerald transition-colors">Proyectos</a>
+                <!--<a href="#contact" class="hover:text-brand-emerald transition-colors">Contacto</a>
+            </div>
+            <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider text-black bg-gradient-to-r from-brand-emerald to-brand-cyan hover:opacity-90 transition-opacity">
+                Hablemos
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </a>-->
+        </div>
+    </nav>
+
+    <!-- 1. SECCIÓN HERO / PORTADA -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-grid-pattern">
+        <!-- Luces de fondo decorativas -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-brand-emerald/10 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-1/4 right-10 w-[350px] h-[350px] bg-brand-cyan/10 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-5xl mx-auto px-6 py-20 text-center relative z-10">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-brand-border bg-brand-card/80 backdrop-blur-md text-xs tracking-widest text-brand-emerald font-semibold uppercase mb-8">  
+            </div>
+            
+            <h1 class="font-display text-5xl sm:text-7xl lg:text-8xl font-black text-white tracking-tight uppercase leading-none mb-6">
+                PORTAFOLIO <br>
+                <span class="text-gradient">2026</span>
+            </h1>
+
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-400 font-light leading-relaxed mb-10">
+                
+
+<br><br>
+
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#projects" class="w-full sm:w-auto px-8 py-4 rounded-full bg-gradient-to-r from-brand-emerald to-brand-cyan text-black font-semibold text-sm tracking-wide uppercase hover:shadow-lg hover:shadow-brand-emerald/20 transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-3">
+                    Proyectos
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+                <a href="#about" class="w-full sm:w-auto px-8 py-4 rounded-full bg-brand-card border border-brand-border text-slate-300 hover:text-white hover:border-slate-500 font-semibold text-sm tracking-wide uppercase transition-all flex items-center justify-center gap-2">
+                    Sobre Mí
+                </a>
+            </div>
+
+            <!-- Tags rápidas de áreas -->
+            <div class="mt-16 pt-8 border-t border-brand-border/40 flex flex-wrap justify-center gap-3 text-xs text-slate-400">
+                <span class="px-3 py-1.5 rounded-md bg-brand-card/60 border border-brand-border/60">UX / UI</span>
+                <span class="px-3 py-1.5 rounded-md bg-brand-card/60 border border-brand-border/60">Diseño Gráfico</span>
+                <span class="px-3 py-1.5 rounded-md bg-brand-card/60 border border-brand-border/60">Branding</span>
+                <span class="px-3 py-1.5 rounded-md bg-brand-card/60 border border-brand-border/60">Audio & Video</span>
+                <span class="px-3 py-1.5 rounded-md bg-brand-card/60 border border-brand-border/60">Fotografía</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. SECCIÓN SOBRE MÍ / SEMBLANZA Y CONTACTO -->
+    <section id="about" class="py-24 bg-slate-950/60 border-y border-brand-border/60 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Foto de perfil y card -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative w-full aspect-square max-w-md mx-auto rounded-3xl overflow-hidden border border-brand-border bg-brand-card p-3 shadow-2xl">
+                        <img src="img/me.png" 
+                             alt="Foto de Perfil" 
+                             class="w-full h-full object-cover rounded-2xl filter grayscale hover:grayscale-0 transition-all duration-500">
+                        <div class="absolute bottom-6 left-6 right-6 p-4 rounded-xl bg-brand-dark/90 backdrop-blur-md border border-brand-border text-xs flex items-center justify-between">
+                            <div>
+                                <p class="text-white font-semibold">León, Guanajuato, México.</p>
+                                <p class="text-slate-400">México • Disponible para proyectos</p>
+                            </div>
+                            <span class="w-2.5 h-2.5 rounded-full bg-brand-emerald animate-ping"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Semblanza y Datos -->
+                <div class="lg:col-span-7 flex flex-col justify-center">
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mb-6">
+                        Soy José López Muñiz 
+                    </h2>
+                                        
+                    <p class="text-slate-300 leading-relaxed mb-6 font-light">
+                       Soy Diseñador Digital me gusta ver como una idea se convierte 
+                       en formas, figuras y colores, generando un impacto visual que cada proyecto necesita. 
+                       Soy fiel creyente del poder de comunicación de una imagen.
+                    </p>
+
+                    
+                    <!-- Habilidades clave -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
+                        <div class="p-3 rounded-xl bg-brand-card border border-brand-border">
+                            <i class="fa-solid fa-palette text-brand-emerald mb-2 text-lg"></i>
+                            <h4 class="text-xs font-semibold text-white">Diseño UX/UI</h4>
+                            <p class="text-[11px] text-slate-400">Figma, Prototype, Design Systems</p>
+                        </div>
+                        <div class="p-3 rounded-xl bg-brand-card border border-brand-border">
+                            <i class="fa-solid fa-vector-square text-brand-cyan mb-2 text-lg"></i>
+                            <h4 class="text-xs font-semibold text-white">Identidad Visual</h4>
+                            <p class="text-[11px] text-slate-400">Illustrator, Brand Guidelines</p>
+                        </div>
+                        <div class="p-3 rounded-xl bg-brand-card border border-brand-border">
+                            <i class="fa-solid fa-video text-brand-accent mb-2 text-lg"></i>
+                            <h4 class="text-xs font-semibold text-white">Audio & Video</h4>
+                            <p class="text-[11px] text-slate-400">Premiere, After Effects, DaVinci</p>
+                        </div>
+                    </div>
+
+                    <!-- Información de Contacto -->
+                    <div id="contact" class="pt-6 border-t border-brand-border/60 flex flex-wrap gap-4 items-center justify-between">
+                        <div class="flex flex-col gap-1">
+                            <span class="text-xs text-slate-500 uppercase tracking-wider">Contactame</span>
+                            <a href="mailto:joselopezmuiz@outlook.com" class="text-white hover:text-brand-emerald font-semibold text-sm transition-colors flex items-center gap-2">
+                                <i class="fa-regular fa-envelope text-brand-emerald"></i> joselopezmuiz@outlook.com
+                            </a>
+                            <a href="tel:4777667205" class="text-white hover:text-brand-emerald font-semibold text-sm transition-colors flex items-center gap-2">
+                            <i class="fa-solid fa-phone text-brand-emerald"></i> 477 766 72 05
+                            </a>
+                            
+                            <h1></h1>
+                        
+                        </div>
+                        <!--<div class="flex items-center gap-3">
+                            <a href="#" target="_blank" class="w-10 h-10 rounded-full bg-brand-card border border-brand-border flex items-center justify-center text-slate-300 hover:text-white hover:border-brand-emerald transition-colors" title="Behance">
+                                <i class="fa-brands fa-behance"></i>
+                            </a>
+                            <a href="#" target="_blank" class="w-10 h-10 rounded-full bg-brand-card border border-brand-border flex items-center justify-center text-slate-300 hover:text-white hover:border-brand-emerald transition-colors" title="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" target="_blank" class="w-10 h-10 rounded-full bg-brand-card border border-brand-border flex items-center justify-center text-slate-300 hover:text-white hover:border-brand-emerald transition-colors" title="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        </div>       <!--  -->
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SECCIÓN DE PROYECTOS (MÓDULOS DE VISTA PREVIA) -->
+    <section id="projects" class="py-24 max-w-7xl mx-auto px-6">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+            <div>
+                <span class="text-brand-cyan text-xs font-semibold tracking-widest uppercase"></span>
+                <h2 class="font-display text-4xl sm:text-5xl font-black text-white mt-1">
+                    PROYECTOS
+                </h2>
+            </div>
+            <p class="text-slate-400 text-sm max-w-md">
+                
+            </p>
+        </div>
+
+        <!-- Grid de Proyectos -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- PROYECTO 1: UX/UI -->
+           <div class="group relative bg-brand-card rounded-2xl overflow-hidden border border-brand-border hover:border-brand-emerald/50 transition-all duration-300 flex flex-col justify-between hover:-translate-y-1 hover:shadow-xl hover:shadow-brand-emerald/5">
+                <div>
+                    <div class="relative aspect-video overflow-hidden bg-slate-900">
+                        <img src="img/UX.jpg"
+                             alt="Fintech App UX/UI" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-dark/80 backdrop-blur-md text-[11px] font-semibold text-brand-emerald border border-brand-emerald/30">
+                            UX / UI Design
+                        </span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-display text-xl font-bold text-white group-hover:text-brand-emerald transition-colors mb-2">
+                            UX/UI Diseño de interfaces
+                        </h3>
+                        <p class="text-slate-400 text-sm line-clamp-2 font-light">
+                            Diseño de interfas de usuario mobil
+                        </p>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <button onclick="openModal('uxui')" class="w-full py-3 px-4 rounded-xl bg-slate-800/80 hover:bg-brand-emerald hover:text-black text-slate-200 text-xs font-semibold uppercase tracking-wider transition-all flex items-center justify-center gap-2">
+                        Ver Proyecto Completo
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- PROYECTO 2: DISEÑO GRÁFICO -->
+            <div class="group relative bg-brand-card rounded-2xl overflow-hidden border border-brand-border hover:border-brand-cyan/50 transition-all duration-300 flex flex-col justify-between hover:-translate-y-1 hover:shadow-xl hover:shadow-brand-cyan/5">
+                <div>
+                    <div class="relative aspect-video overflow-hidden bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80" 
+                             alt="Editorial y Gráfico" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-dark/80 backdrop-blur-md text-[11px] font-semibold text-brand-cyan border border-brand-cyan/30">
+                            Diseño Gráfico
+                        </span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-display text-xl font-bold text-white group-hover:text-brand-cyan transition-colors mb-2">
+                            Diseño Gráfico
+                        </h3>
+                        <p class="text-slate-400 text-sm line-clamp-2 font-light">
+                            Diseño de flayers y banner publicitarios
+                        </p>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <button onclick="openModal('graphic')" class="w-full py-3 px-4 rounded-xl bg-slate-800/80 hover:bg-brand-cyan hover:text-black text-slate-200 text-xs font-semibold uppercase tracking-wider transition-all flex items-center justify-center gap-2">
+                        Ver Proyecto Completo
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- PROYECTO 3: CREACIÓN DE LOGO -->
+            <div class="group relative bg-brand-card rounded-2xl overflow-hidden border border-brand-border hover:border-brand-accent/50 transition-all duration-300 flex flex-col justify-between hover:-translate-y-1 hover:shadow-xl hover:shadow-brand-accent/5">
+                <div>
+                    <div class="relative aspect-video overflow-hidden bg-slate-900">
+                        <img src="img/brand.jpg" 
+                             alt="Branding y Logo" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-dark/80 backdrop-blur-md text-[11px] font-semibold text-brand-accent border border-brand-accent/30">
+                            Logotipo & Branding
+                        </span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-display text-xl font-bold text-white group-hover:text-brand-accent transition-colors mb-2">
+                            Identidad de Marca 
+                        </h3>
+                        <p class="text-slate-400 text-sm line-clamp-2 font-light">
+                            Diseño de logotipo
+                        </p>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <button onclick="openModal('logo')" class="w-full py-3 px-4 rounded-xl bg-slate-800/80 hover:bg-brand-accent hover:text-white text-slate-200 text-xs font-semibold uppercase tracking-wider transition-all flex items-center justify-center gap-2">
+                        Ver Proyecto Completo
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- PROYECTO 4: AUDIO Y VIDEO -->
+            <div class="group relative bg-brand-card rounded-2xl overflow-hidden border border-brand-border hover:border-purple-500/50 transition-all duration-300 flex flex-col justify-between hover:-translate-y-1 hover:shadow-xl hover:shadow-purple-500/5">
+                <div>
+                    <div class="relative aspect-video overflow-hidden bg-slate-900">
+                        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80" 
+                             alt="Audio y Video" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-dark/80 backdrop-blur-md text-[11px] font-semibold text-purple-400 border border-purple-500/30">
+                            Audio & Video
+                        </span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-display text-xl font-bold text-white group-hover:text-purple-400 transition-colors mb-2">
+                            Producción Audiovisual
+                        </h3>
+                        <p class="text-slate-400 text-sm line-clamp-2 font-light">
+                            Participacion en distintos proyectos audio visuales 
+                        </p>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <button onclick="openModal('media')" class="w-full py-3 px-4 rounded-xl bg-slate-800/80 hover:bg-purple-500 hover:text-white text-slate-200 text-xs font-semibold uppercase tracking-wider transition-all flex items-center justify-center gap-2">
+                        Ver Proyecto Completo
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- PROYECTO 5: FOTOGRAFÍA -->
+            <div class="group relative bg-brand-card rounded-2xl overflow-hidden border border-brand-border hover:border-amber-500/50 transition-all duration-300 flex flex-col justify-between hover:-translate-y-1 hover:shadow-xl hover:shadow-amber-500/5 md:col-span-2 lg:col-span-1">
+                <div>
+                    <div class="relative aspect-video overflow-hidden bg-slate-900">
+                        <img src="img/foto.jpg" 
+                             alt="Fotografía" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-dark/80 backdrop-blur-md text-[11px] font-semibold text-amber-400 border border-amber-500/30">
+                            Fotografía
+                        </span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-display text-xl font-bold text-white group-hover:text-amber-400 transition-colors mb-2">
+                            Serie Fotográfica "Luz Urbana"
+                        </h3>
+                        <p class="text-slate-400 text-sm line-clamp-2 font-light">
+                            Colección de fotografía de arquitectura y retrato en entorno urbano con revelado digital en Lightroom.
+                        </p>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <button onclick="openModal('photo')" class="w-full py-3 px-4 rounded-xl bg-slate-800/80 hover:bg-amber-500 hover:text-black text-slate-200 text-xs font-semibold uppercase tracking-wider transition-all flex items-center justify-center gap-2">
+                        Ver Proyecto Completo
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 border-t border-brand-border/60 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+            <p>© 2026  Todos los derechos reservados.</p>
+            <p class="flex items-center gap-1">
+                Diseñado con <i class="fa-solid fa-heart text-brand-emerald"></i> en Leondres.
+            </p>
+        </div>
+    </footer>
+
+    <!-- 4. MODAL INTERACTIVO PARA DETALLES DEL PROYECTO -->
+    <div id="projectModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 opacity-0 pointer-events-none transition-all duration-300">
+        <!-- Overlay oscuro -->
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-md" onclick="closeModal()"></div>
+
+        <!-- Contenedor del Modal -->
+        <div class="relative w-full max-w-4xl max-h-[90vh] bg-brand-card border border-brand-border rounded-3xl overflow-y-auto shadow-2xl flex flex-col z-10 transition-transform duration-300 scale-95" id="modalContainer">
+            
+            <!-- Modal Header (Botón cerrar) -->
+            <div class="sticky top-0 right-0 p-4 z-20 flex justify-end bg-gradient-to-b from-brand-card via-brand-card/90 to-transparent">
+                <button onclick="closeModal()" class="w-10 h-10 rounded-full bg-slate-800/80 hover:bg-red-500/20 hover:text-red-400 text-slate-300 border border-brand-border flex items-center justify-center transition-colors">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <!-- Modal Content Dinámico -->
+            <div class="px-6 pb-10 sm:px-10 -mt-8" id="modalBody">
+                <!-- Se llena dinámicamente con JS -->
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT / LÓGICA DEL MODAL -->
+    <script>
+        // Datos detallados de cada proyecto
+        const projectsData = {
+            uxui: {
+                category: "UX / UI Design",
+                tagColor: "text-brand-emerald border-brand-emerald/30 bg-brand-emerald/10",
+                title: "Diseño de interfaz de usuario para una app orientada a adultos de la tercera edad.",
+                description: "Nova es un app diseñada para el control y bienestar de los adultos de la tercera edad",
+                images: [
+                    "img/nova.jpg",
+                    
+                ],
+                role: "Diseñador de interfaz de usuario",
+                duration: "4 Meses",
+                tools: ["FlutterFlow", "Ilustrador"],
+                deliverables: ["Control de ejercicios", "Prototipo interactivo navegable"]
+            },
+            graphic: {
+                category: "Diseño Gráfico",
+                tagColor: "text-brand-cyan border-brand-cyan/30 bg-brand-cyan/10",
+                title: "",
+                description: "Diseño de flayers para negocio de chocolates artesanales originariós de la ciudad de León, Guanajuato",
+                images: [
+                    "img/bombones.jpg",
+                    "img/banner-dia.jpg",
+                    "img/menu-cho.jpg",
+                ],
+                role: "Diseñador",
+                duration: "1 Mes",
+                tools: ["Adobe Illustrator", "Fotografía"],
+                deliverables: ["Fotografias de chocolates", "Pósters promocionales para redes sociales",]
+            },
+            logo: {
+                category: "Logotipo & Branding",
+                tagColor: "text-brand-accent border-brand-accent/30 bg-brand-accent/10",
+                title: "Identidad de Marca Taquería LOS CARNELS",
+                description: "Diseño de identidad visual para taquería en León, Guanajuato.",
+                images: [
+                    "img/branding-carnales.jpg",
+                    
+                ],
+                role: "Diseñador",
+                duration: "3 Semanas",
+                tools: ["Adobe Illustrator", "Photoshop Mockups", ""],
+                deliverables: ["Isologotipo vectorial escalable", "Manual de Marca", ]
+            },
+            media: {
+                category: "Audio & Video",
+                tagColor: "text-purple-400 border-purple-500/30 bg-purple-500/10",
+                title: "Producción Audiovisual",
+                description: "Colaboración en diversos proyectos audiovisuales incluyendo cortometrajes, videoclips musicales, contenido informativo, he desempeñado roles de acuerdo a las necesidades del proyecto tales como director de fotografía, asistente de fotografía, productor, script. ",
+                videos: [
+                    "https://www.youtube.com/embed/2YWagaSmCgw",
+                    "https://youtube.com/embed/Xs2x3QC9PIE",
+                    "https://youtube.com/embed/9_nBgyPeRTU"   
+                        ],
+                images: [
+                    
+                ],
+                role: "Director fotografía, Asistente de fotografía, productor, script, editor de video y audio",
+                duration: "Dependiendo de cada proyecto",
+                tools: ["Premiere Pro", "Adobe Audition"],
+                deliverables: ["Video final en 4K UHD", "Masterización de audio estéreo", "Teaser promocional para redes sociales"]
+            },
+            photo: {
+                category: "Fotografía",
+                tagColor: "text-amber-400 border-amber-500/30 bg-amber-500/10",
+                title: "Serie Fotográfica 'Luz Urbana'",
+                description: "Proyecto fotográfico documental que captura el contraste entre la arquitectura moderna y la interacción humana en momentos de transición cromática durante el atardecer y la noche.",
+                images: [
+                    "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=80",
+                    "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=80",
+                    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80"
+  
+                ],
+                
+                role: "Fotógrafo Retratista & Documental",
+                duration: "4 Semanas",
+                tools: ["Cámara Mirrorless 35mm", "Adobe Lightroom Classic", "Photoshop retouching"],
+                deliverables: ["Galería fotográfica de 25 piezas en alta resolución", "Edición de color personalizada Preset Pack"]
+            }
+        };
+
+        // Función para abrir el modal con la información respectiva
+        function openModal(projectId) {
+            const data = projectsData[projectId];
+            if (!data) return;
+
+            const modal = document.getElementById('projectModal');
+            const modalContainer = document.getElementById('modalContainer');
+            const modalBody = document.getElementById('modalBody');
+
+            function openModal(projectId) {
+    const data = projectsData[projectId];
+    if (!data) return;
+
+    const modal = document.getElementById('projectModal');
+    const modalContainer = document.getElementById('modalContainer');
+    const modalBody = document.getElementById('modalBody');
+
+            }
+
+            // Construir HTML interno del modal
+            modalBody.innerHTML = `
+                <div class="mb-6">
+                    <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider border ${data.tagColor} mb-3">
+                        ${data.category}
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">${data.title}</h2>
+                </div>
+
+             
+
+                <!-- REPRODUCTOR DE VIDEO video clip musical-->
+                ${data.videos?.[0] ? `
+                    <div class="mb-8">
+                        <div class="aspect-video rounded-2xl overflow-hidden border border-brand-border bg-black">
+                                ${data.videos.map(video => `
+                                <iframe
+                                    src="${data.videos[0]}"
+                                    class="w-full h-full"
+                                    title="AU"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    allowfullscreen>
+                                </iframe>
+                            `).join('')}
+                        </div>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg mb-4">
+                       Productor videoclip musical | Banda de Pop Rock - Pink Chicks
+                    </h3>
+                    <hr class="border-t border-brand-border my-8">
+                ` : ''}
+                    <!-- Descripción del proyecto - video clip -->
+                    
+
+
+                    <!-- REPRODUCTOR DE VIDEO AU-->
+                ${data.videos?.[1] ? `
+                    <div class="mb-8">
+                        <div class="aspect-video rounded-2xl overflow-hidden border border-brand-border bg-black">
+                                ${data.videos.map(video => `
+                                <iframe
+                                    src="${data.videos[1]}"
+                                    class="w-full h-full"
+                                    title="Video de producción audiovisual"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    allowfullscreen>
+                                </iframe>
+                            `).join('')}
+                        </div>
+                    </div>
+                     <h3 class="text-white font-semibold text-lg mb-4">
+                       Productor video informativo | Video para el área de soporte técnico de la Universidad Iberoamericana León
+                    </h3>
+                ` : ''}
+
+               
+
+                      <hr class="border-t border-brand-border my-8">
+
+                      <!-- REPRODUCTOR DE VIDEO iniciar sesión-->
+                ${data.videos?.[2] ? `
+                    <div class="mb-8">
+                        <div class="aspect-video rounded-2xl overflow-hidden border border-brand-border bg-black">
+                                ${data.videos.map(video => `
+                                <iframe
+                                    src="${data.videos[2]}"
+                                    class="w-full h-full"
+                                    title="Video de producción audiovisual"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    allowfullscreen>
+                                </iframe>
+                            `).join('')}
+                        </div>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg mb-4">
+                       Productor y editor | Serie de videos dirigidos para docentes de la Universidad Iberoamericana
+                    </h3>
+                ` : ''}
+                
+
+                <!-- Galería de imágenes / Slider simulado -->
+                <div class="grid grid-cols-1 gap-4 mb-8">
+                    ${data.images.map((img, index) => `
+                        <div class="overflow-hidden rounded-2xl border border-brand-border bg-slate-900">
+                            <img src="${img}" alt="Muestra de proyecto ${index + 1}" class="w-full h-auto object-cover hover:scale-102 transition-transform duration-300">
+                        </div>
+                    `).join('')}
+                </div>
+
+                <!-- Detalles y Descripción -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 pt-4 border-t border-brand-border">
+                    <div class="lg:col-span-2">
+                        <h3 class="text-white font-semibold text-lg mb-3">Descripción General</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed font-light mb-6">
+                            ${data.description}
+                        </p>
+
+                        <h4 class="text-white font-semibold text-sm mb-2">Entregables Clave</h4>
+                        <ul class="list-disc list-inside text-slate-400 text-xs space-y-1">
+                            ${data.deliverables.map(item => `<li>${item}</li>`).join('')}
+                        </ul>
+                    </div>
+
+                    <!-- Ficha Técnica -->
+                    <div class="p-5 rounded-2xl bg-brand-dark/80 border border-brand-border space-y-4 text-xs">
+                        <div>
+                            <span class="text-slate-500 uppercase font-semibold">Rol:</span>
+                            <p class="text-white font-medium mt-0.5">${data.role}</p>
+                        </div>
+                        <div>
+                            <span class="text-slate-500 uppercase font-semibold">Duración:</span>
+                            <p class="text-white font-medium mt-0.5">${data.duration}</p>
+                        </div>
+                        <div>
+                            <span class="text-slate-500 uppercase font-semibold">Herramientas / Software:</span>
+                            <div class="flex flex-wrap gap-1.5 mt-2">
+                                ${data.tools.map(tool => `
+                                    <span class="px-2.5 py-1 rounded-md bg-brand-card border border-brand-border text-slate-300">${tool}</span>
+                                `).join('')}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            // Mostrar animación
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            modalContainer.classList.remove('scale-95');
+            modalContainer.classList.add('scale-100');
+            document.body.style.overflow = 'hidden'; // Bloquear scroll de fondo
+        }
+
+        // Función para cerrar el modal
+        function closeModal() {
+            const modal = document.getElementById('projectModal');
+            const modalContainer = document.getElementById('modalContainer');
+
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            modalContainer.classList.remove('scale-100');
+            modalContainer.classList.add('scale-95');
+            document.body.style.overflow = 'auto'; // Restaurar scroll
+        }
+
+        // Cerrar modal al presionar la tecla ESC
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeModal();
+            }
+            
+        });
+        
+    </script>
+</body>
+</html>
